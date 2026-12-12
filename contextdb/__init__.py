@@ -39,11 +39,22 @@ from contextdb.core.models import (
 )
 from contextdb.core.policy import TrustPolicy
 from contextdb.pool import ContextDBPool
+from contextdb.portability import (
+    CMF_SCHEMA_VERSION,
+    ImportReport,
+    ParsedMemoryBundle,
+    PortableMemoryRecord,
+    export_memories,
+    export_portable_memories,
+    import_memories,
+    parse_portable_memories,
+)
 from contextdb.utils.embeddings import EmbeddingProvider
 
 __version__ = "0.4.9"
 
 __all__ = [
+    "CMF_SCHEMA_VERSION",
     "Clock",
     "ConfigError",
     "ContextDB",
@@ -60,6 +71,7 @@ __all__ = [
     "EvolutionTargetNotFoundError",
     "EvolutionTargetRequiredError",
     "FrozenClock",
+    "ImportReport",
     "MemoryEvolutionError",
     "MemoryEvolutionResult",
     "MemoryItem",
@@ -69,6 +81,8 @@ __all__ = [
     "MemoryType",
     "PIIAnnotation",
     "PIIType",
+    "ParsedMemoryBundle",
+    "PortableMemoryRecord",
     "PrivacyError",
     "RetentionPolicy",
     "ScopeConflictError",
@@ -78,7 +92,11 @@ __all__ = [
     "TrustPolicy",
     "UnauthorizedError",
     "__version__",
+    "export_memories",
+    "export_portable_memories",
+    "import_memories",
     "init",
+    "parse_portable_memories",
     "utc_now",
 ]
 
