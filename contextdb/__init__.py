@@ -51,7 +51,7 @@ from contextdb.portability import (
 )
 from contextdb.utils.embeddings import EmbeddingProvider
 
-__version__ = "0.4.9"
+__version__ = "0.4.10"
 
 __all__ = [
     "CMF_SCHEMA_VERSION",

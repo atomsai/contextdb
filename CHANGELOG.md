@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## 0.4.10 — 2026-12-12
+
+- Added the open `cmf/v1` portable memory bundle contract and single-node
+  offline portability helpers (`contextdb.portability`, re-exported from
+  `contextdb`): `CMF_SCHEMA_VERSION`, `PortableMemoryRecord`,
+  `ParsedMemoryBundle`, `ImportReport`, `parse_portable_memories()`,
+  `export_portable_memories()`, `import_memories()`, and `export_memories()`.
+- Added offline parsers with auto-detection (`auto`), validation, and
+  deduplication for `cmf_v1` (JSONL, JSON array, or envelope), ChatGPT
+  `memories.json` (`chatgpt`), Claude XML `<userMemories>` / JSON (`claude`),
+  Mem0 JSON (`mem0`), and `MEMORY.md` Markdown (`markdown`), plus deterministic
+  `cmf_v1` JSONL and `markdown` exporters.
+- Added offline `contextdb import` and `contextdb export` CLI subcommands
+  supporting `--from auto|cmf_v1|chatgpt|claude|mem0|markdown`, `--format
+  cmf_v1|markdown`, `--db`, `--user-id`, and `--dry-run` with local mock
+  embeddings by default so imports and exports run without API keys or network
+  access.
+
 ## 0.4.9 — 2026-11-15
 
 - `ContextDB.pending_confirmations()` (unslotted) now excludes superseded
